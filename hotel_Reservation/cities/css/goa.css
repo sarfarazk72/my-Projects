@@ -1,0 +1,236 @@
+/* ===== GLOBAL ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  background: #0d3b66;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 80px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.navbar .logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.navbar nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 25px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.navbar nav a:hover,
+.navbar nav a.active {
+  color: #ffd700;
+}
+
+/* ===== HERO ===== */
+.city-hero {
+  position: relative;
+  height: 60vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay {
+  background-color: rgba(0,0,0,0.55);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.overlay h2 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.overlay p {
+  font-size: 1.2rem;
+  max-width: 600px;
+}
+
+/* ===== CITY DETAILS ===== */
+.city-detail {
+  padding: 70px 100px;
+  background-color: white;
+  text-align: center;
+}
+
+.city-content h2 {
+  color: #0d3b66;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.city-content p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #555;
+  max-width: 900px;
+  margin: 0 auto 40px;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.info-grid div {
+  background: #f2f6fc;
+  border-radius: 12px;
+  padding: 20px;
+  transition: transform 0.3s;
+}
+
+.info-grid div:hover {
+  transform: translateY(-5px);
+}
+
+/* ===== HOTELS LIST ===== */
+.city-hotels {
+  padding: 80px 100px;
+  background: #f8fbff;
+  text-align: center;
+}
+
+.city-hotels h2 {
+  color: #0d3b66;
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+.hotel-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.hotel-card {
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.hotel-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.hotel-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.hotel-info {
+  padding: 20px;
+}
+
+.hotel-info h3 {
+  color: #0d3b66;
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.hotel-info p {
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-weight: 600;
+  color: #0d3b66;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: #0d3b66;
+  color: white;
+  padding: 60px 100px 20px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.footer-links a {
+  display: block;
+  color: #ffd700;
+  text-decoration: none;
+  margin-bottom: 8px;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #ffcc00;
+}
+
+.footer-social .social-icons img {
+  width: 28px;
+  margin-right: 10px;
+  filter: brightness(0) invert(1);
+  transition: transform 0.3s;
+}
+
+.footer-social .social-icons img:hover {
+  transform: scale(1.1);
+}
+
+.footer-review p {
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+}
+
+.footer-bottom {
+  text-align: center;
+  color: #ccc;
+  font-size: 0.9rem;
+  margin-top: 30px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .city-detail, .city-hotels {
+    padding: 50px 30px;
+  }
+
+  .overlay h2 {
+    font-size: 2.3rem;
+  }
+}
